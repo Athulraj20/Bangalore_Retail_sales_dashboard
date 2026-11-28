@@ -1,4 +1,6 @@
-Retail Sales Dashboard
+Bangalore Retail Sales Dashboard
+<img width="1373" height="767" alt="Screenshot 2026-11-25 104447" src="https://github.com/user-attachments/assets/920d5fe8-c053-4f93-80d5-0dbc8e7b17b6" />
+
 
 An interactive Power BI portfolio project for exploring sales across six Bengaluru store IDs. The report helps answer when sales changed, which products contributed, and which transactions explain the change.
 
@@ -44,4 +46,3 @@ Original customer names were replaced with fictional names in selected records d
 1. Download `Retail Dashboard.pbix` from the repository.
 2. Open it in **Power BI Desktop** on Windows to explore the report and its slicers.
 3. For refresh or reproduction, use a shareable source with matching tables and columns. In Power BI Desktop, update the source location under **Transform data → Data source settings**, then refresh.
-4. <img width="1373" height="767" alt="Dashboard 1" src="https://github.com/user-attachments/assets/07802ab5-4d15-4121-8b73-f20aa6e1c61b" />
